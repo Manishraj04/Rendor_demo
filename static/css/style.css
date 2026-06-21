@@ -1,0 +1,287 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===========================
+   BODY
+=========================== */
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px;
+
+    /* BACKGROUND IMAGE */
+    background:
+        linear-gradient(rgba(2,6,23,0.75), rgba(2,6,23,0.85)),
+        url("../images/images(2).jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+}
+/* ===========================
+   MAIN CARD
+=========================== */
+
+.container{
+    background:rgba(15,23,42,0.85);
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+/* ===========================
+   TITLE
+=========================== */
+
+h1{
+
+    text-align:center;
+
+    color:#ffffff;
+
+    font-size:40px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+    letter-spacing:1px;
+
+}
+
+.subtitle{
+
+    text-align:center;
+
+    color:#CBD5E1;
+
+    font-size:17px;
+
+    margin-bottom:35px;
+
+}
+
+/* ===========================
+   GRID
+=========================== */
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:22px;
+
+}
+
+/* ===========================
+   FORM
+=========================== */
+
+.form-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+label{
+
+    color:#F8FAFC;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    margin-bottom:8px;
+
+}
+
+/* ===========================
+   INPUT
+=========================== */
+
+input,
+select{
+
+    background:#1E293B;
+
+    color:white;
+
+    border:2px solid transparent;
+
+    border-radius:14px;
+
+    padding:15px;
+
+    font-size:15px;
+
+    transition:.3s;
+
+    outline:none;
+
+}
+
+input::placeholder{
+
+    color:#94A3B8;
+
+}
+
+input:focus,
+select:focus{
+
+    border-color:#3B82F6;
+
+    box-shadow:
+    0 0 12px rgba(59,130,246,.5);
+
+    transform:translateY(-2px);
+
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+
+.predict-btn{
+
+    margin-top:35px;
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:16px;
+
+    font-size:22px;
+
+    font-weight:700;
+
+    color:white;
+
+    cursor:pointer;
+
+    background:linear-gradient(90deg,#2563EB,#3B82F6,#60A5FA);
+
+    transition:.3s;
+
+    box-shadow:
+    0 10px 25px rgba(37,99,235,.45);
+
+}
+
+.predict-btn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:
+    0 20px 40px rgba(37,99,235,.6);
+
+}
+
+/* ===========================
+   RESULT CARD
+=========================== */
+
+.result{
+
+    margin-top:35px;
+
+    background:#111827;
+
+    border-left:6px solid #22C55E;
+
+    border-radius:16px;
+
+    padding:25px;
+
+    text-align:center;
+
+    box-shadow:
+    0 15px 35px rgba(0,0,0,.35);
+
+}
+
+.result h2{
+
+    color:#F8FAFC;
+
+    margin-bottom:15px;
+
+    font-size:26px;
+
+}
+
+.result p{
+
+    color:#22C55E;
+
+    font-size:28px;
+
+    font-weight:700;
+
+}
+
+/* ===========================
+   HOVER EFFECT
+=========================== */
+
+.container:hover{
+
+    transform:translateY(-5px);
+
+    transition:.4s;
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:900px){
+
+.grid{
+
+grid-template-columns:1fr;
+
+}
+
+.container{
+
+padding:25px;
+
+}
+
+h1{
+
+font-size:30px;
+
+}
+
+.predict-btn{
+
+font-size:18px;
+
+}
+
+}
